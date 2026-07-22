@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+.env
+
+# source PDFs stay local — corpus is public docs the user downloads themselves
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/SOURCE.txt
+data/processed/*
+!data/processed/.gitkeep
+
+# chroma persistence
+vector_db/*
+!vector_db/.gitkeep
+
+.pytest_cache/
+.DS_Store

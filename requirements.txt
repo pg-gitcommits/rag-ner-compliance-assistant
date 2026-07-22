@@ -1,0 +1,27 @@
+# Phase 1: ingestion + retrieval
+pymupdf==1.24.10
+sentence-transformers==3.1.1
+chromadb==0.5.5
+posthog<4  # pin: chromadb 0.5.5's telemetry call breaks against posthog>=4's capture() signature
+numpy==1.26.4
+tqdm==4.66.5
+python-dotenv==1.0.1
+
+# API
+fastapi>=0.139.2  # bumped from 0.115.0 -- streamlit (phase 4) pulled in a newer
+                  # starlette that 0.115.0's Router.__init__ call was incompatible with
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+
+# testing
+pytest==8.3.3
+
+# Phase 2: LLM generation
+anthropic>=0.69.0
+
+# Phase 3: entity extraction
+spacy>=3.7,<3.9
+
+# Phase 4: chat UI
+streamlit>=1.38
+requests>=2.32  # frontend/app.py imports this directly -- don't rely on a transitive pull-in

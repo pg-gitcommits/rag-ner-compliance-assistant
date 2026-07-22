@@ -1,0 +1,246 @@
+[
+  {
+    "question": "As of what date are the Global Tree C-Sink guidelines valid, and what is the transition deadline for companies certified under the pilot version 0.9?",
+    "answer": "The guidelines are valid as of 15th March 2024. Companies already certified under the pilot Global Tree C-Sink (version 0.9) have a transition period until 31st December 2024.",
+    "relevant_pages": [
+      1
+    ]
+  },
+  {
+    "question": "What is the maximum size of a Management Unit under the Global Tree C-Sink?",
+    "answer": "A management unit can span up to a maximum of 50 hectares.",
+    "relevant_pages": [
+      13
+    ]
+  },
+  {
+    "question": "What is the maximum size of a C-Sink Unit, and how many C-Sink units would a 50 ha management unit be subdivided into?",
+    "answer": "A C-Sink Unit is a contiguous land area spanning up to a maximum of 10 ha. A 50 ha management unit would be subdivided into at least five separate 10 ha C-Sink units.",
+    "relevant_pages": [
+      14
+    ]
+  },
+  {
+    "question": "What accuracy level must a carbon accounting method achieve when validated against ground data?",
+    "answer": "The carbon accounting method must be validated against ground data and yield results with an accuracy level of \u00b110%.",
+    "relevant_pages": [
+      15
+    ]
+  },
+  {
+    "question": "What is the minimum temporal resolution required for monitoring the entire project area under the basic requirements for carbon accounting?",
+    "answer": "The method must be able to monitor the entire project area at a temporal resolution of at least 5 years (e.g., measuring the whole area every five years, or 20% of the area each year).",
+    "relevant_pages": [
+      15
+    ]
+  },
+  {
+    "question": "Which dMRV technology is listed as accredited for the Single Tree Tracking measurement approach as of January 2024?",
+    "answer": "The TREEO App is listed as the accredited technology for the Single Tree Tracking measurement approach (Table 2, as of 01/2024).",
+    "relevant_pages": [
+      16
+    ]
+  },
+  {
+    "question": "What safety margin is added to a certified expected C-Sink curve once it is approved?",
+    "answer": "A security margin of at least 20% is added to the expected C-Sink curve upon approval by the certifier.",
+    "relevant_pages": [
+      17
+    ]
+  },
+  {
+    "question": "How many years must a C-Sink Manager retain the comprehensive, non-aggregated primary C-Sink dataset?",
+    "answer": "The C-Sink Manager must retain the comprehensive, non-aggregated dataset for a minimum of 10 years.",
+    "relevant_pages": [
+      18
+    ]
+  },
+  {
+    "question": "How many tree species must a management unit contain to qualify for Biodiversity Level I (indicator B01), and what is the maximum cover allowed for the dominating species?",
+    "answer": "The management unit must contain at least 2 tree species, and the dominating tree species must cover less than 80% of the management unit (or present less than 80% of the total number of trees planted).",
+    "relevant_pages": [
+      20,
+      21
+    ]
+  },
+  {
+    "question": "What percentage of trees planted and maintained in a management unit must represent endangered or near-threatened IUCN species to satisfy indicator B10 (Level III)?",
+    "answer": "At least 5% of the trees planted and maintained in a management unit must represent endangered or near-threatened species according to the IUCN red list classification (NT, VU, EN, CR, or EW).",
+    "relevant_pages": [
+      21
+    ]
+  },
+  {
+    "question": "What is the minimum percentage of a management unit that must be designated as a logging-protected conservation area under indicator C01, and for how many years must it be excluded from tree logging?",
+    "answer": "At least 10% of the management unit must be designated as the protected conservation area, and it must be excluded from any tree logging for 30 years.",
+    "relevant_pages": [
+      22
+    ]
+  },
+  {
+    "question": "Under what size and conservation-area conditions can a monoculture plantation optimized for biomass production be certified under the Global Tree C-Sink guidelines?",
+    "answer": "The plantation must not be larger than 10 ha and must be surrounded by a conservation area (as defined per C01) of at least equivalent size to the plantation area (e.g., a 20 ha management unit comprised of 10 ha monoculture plantation and 10 ha conservation area).",
+    "relevant_pages": [
+      23
+    ]
+  },
+  {
+    "question": "What is the maximum rate of mineral nitrogen fertilizer application permitted during the initial five years after planting?",
+    "answer": "Mineral nitrogen fertilizer application must not exceed a rate of 100 kg N per hectare per year during the initial five years after planting or replanting following a harvest.",
+    "relevant_pages": [
+      24,
+      25
+    ]
+  },
+  {
+    "question": "What percentage of soil surface coverage by living or dead biomass defines 'permanent ground cover'?",
+    "answer": "A 'permanent ground cover' is characterized by more than 75% of the soil surface being covered by living or dead biomass throughout the year.",
+    "relevant_pages": [
+      25
+    ]
+  },
+  {
+    "question": "For how many years after planting can seedlings be irrigated using ground or river water to increase survival rates?",
+    "answer": "Seedlings can be irrigated for up to five years after planting; after this period, ground or river water irrigation is not permitted.",
+    "relevant_pages": [
+      25
+    ]
+  },
+  {
+    "question": "What is the minimum percentage of carbon assimilated by biomass within a C-Sink Unit that must be retained at all times under the harvest practice rules?",
+    "answer": "At all times, a minimum of 40% of the carbon assimilated by the biomass within a C-Sink Unit must be retained in living tree biomass (based on the highest carbon stock ever recorded for that unit).",
+    "relevant_pages": [
+      26
+    ]
+  },
+  {
+    "question": "How long after harvest can soil in harvested areas remain exposed without vegetative cover before replanting is required?",
+    "answer": "Soil in harvested areas should not remain exposed to direct sunlight and rain without vegetative cover for a period exceeding three months post-harvest.",
+    "relevant_pages": [
+      27
+    ]
+  },
+  {
+    "question": "What three risks must every project's risk-assessment and risk-mitigation strategy cover at minimum?",
+    "answer": "The risk-assessment and risk-mitigation strategies must cover at least: a) risk of high seedling mortality, b) risk of pests, and c) risk of fire.",
+    "relevant_pages": [
+      27
+    ]
+  },
+  {
+    "question": "What percentage of the average regional forest carbon stock must an afforested area reach before additional carbon sequestration can be claimed as an additional C-Sink, if the land was forested within the previous 10 years?",
+    "answer": "The new forest must first capture and store at least 30% of the carbon formerly stored in the previous forest (using IPCC regional average carbon stock figures) before sequestration beyond that threshold can be claimed as additional C-Sinks.",
+    "relevant_pages": [
+      29,
+      30
+    ]
+  },
+  {
+    "question": "How many years of land-use history documentation must be submitted for each Management Unit under the baseline land use rules?",
+    "answer": "Comprehensive documentation of the land-use history spanning the last 10 years before project start must be submitted for each Management Unit.",
+    "relevant_pages": [
+      30
+    ]
+  },
+  {
+    "question": "What minimum biodiversity ranking must be achieved if the land was occupied by primary or secondary forest within the previous 10 years before project start?",
+    "answer": "The reforested area must achieve a biodiversity rating of at least Level II.",
+    "relevant_pages": [
+      30
+    ]
+  },
+  {
+    "question": "What is the minimum area, minimum tree height, and minimum canopy cover used to define a 'forest' under these guidelines?",
+    "answer": "A forest is defined as a contiguous area spanning at least 0.5 hectares, dominated by trees at least 5 meters tall, with a canopy coverage of at least 30 percent. This excludes land under agricultural or urban land use; vegetation below these thresholds is classified as bushland.",
+    "relevant_pages": [
+      31,
+      59
+    ]
+  },
+  {
+    "question": "What is the recommended planting density (trees per hectare) for silvo-pastoral systems established on permanent grasslands?",
+    "answer": "Planting densities are recommended at up to 200 trees per hectare for silvo-pastoral systems on permanent grasslands, though higher densities can be considered depending on project goals.",
+    "relevant_pages": [
+      33
+    ]
+  },
+  {
+    "question": "Which two soil categories are deemed ineligible for Tree C-Sink projects under the wetlands rules?",
+    "answer": "Histosols (organic/peat soils, e.g. peatlands and swamps) and Gleysols (groundwater-influenced mineral soils) are deemed ineligible.",
+    "relevant_pages": [
+      34
+    ]
+  },
+  {
+    "question": "What is the maximum allowable land lease contract duration, and what is the shorter maximum when leasing from an individual or local community?",
+    "answer": "The land lease contract duration should be at most 100 years. When leasing from an individual or a local community, the maximum allowable contract length is 60 years.",
+    "relevant_pages": [
+      35
+    ]
+  },
+  {
+    "question": "What emission factor (t CO2e) is used for 1 liter of diesel under the Global Tree C-Sink emission conversion factors table?",
+    "answer": "1 liter of diesel corresponds to 0.00269 t CO2e (source: EPA, 2023).",
+    "relevant_pages": [
+      39
+    ]
+  },
+  {
+    "question": "What safety margin percentage is added to annual scope 1 and scope 2 emissions to account for miscellaneous scope 3 emissions when calculating carbon expenditures?",
+    "answer": "A 10% safety margin is added: Carbon Expenditures = (annual scope 1 + scope 2 emissions) * 1.1.",
+    "relevant_pages": [
+      40
+    ]
+  },
+  {
+    "question": "What is the minimum time required to finalize the C-Sink certification process under the Global Tree C-Sink?",
+    "answer": "A minimum of three months is necessary to finalize the certification process, though duration can extend substantially depending on factors like data completeness and project scope.",
+    "relevant_pages": [
+      44
+    ]
+  },
+  {
+    "question": "At what minimum frequency must on-site audits be conducted for each management unit, and what percentage of management units must undergo random annual inspection?",
+    "answer": "On-site audits must encompass each management unit at a minimum of once every five years (with the first audit in the year of implementation). Additionally, a random sample comprising at least 5% of the management units undergoes annual inspections.",
+    "relevant_pages": [
+      50
+    ]
+  },
+  {
+    "question": "At what maximum altitude above the canopy must annual aerial imagery be captured by drone for C-Sink certification?",
+    "answer": "Aerial imagery must be captured at an altitude no greater than 100m above the canopy, covering the whole Management Unit.",
+    "relevant_pages": [
+      50
+    ]
+  },
+  {
+    "question": "What is the minimum percentage of incoming dMRV data that must be randomly sampled and inspected by the C-Sink Manager for data quality assurance?",
+    "answer": "A random sampling of a minimum of 1% of the incoming data must be inspected by the C-Sink Manager.",
+    "relevant_pages": [
+      51
+    ]
+  },
+  {
+    "question": "What unit is used to quantify Global Cooling Services, and what does it mean physically?",
+    "answer": "Global Cooling Services are quantified in units of t aCO2e (\"ton annually stored CO2 equivalent\"). One t aCO2e signifies the physical sequestration of carbon corresponding to the removal of 1 t CO2e from the atmosphere, sustained over an annual period (e.g., a C-Sink sequestering 100 t CO2e over a decade can be marketed as 100 t aCO2e annually, or 1,000 t aCO2e over 10 years).",
+    "relevant_pages": [
+      53,
+      59,
+      60
+    ]
+  },
+  {
+    "question": "What is the maximum duration into the future recommended for pre-purchase agreements linked to anticipated future Global Cooling Services?",
+    "answer": "The Global Tree C-Sink recommends limiting the duration of pre-purchase agreements to a maximum of 10 years into the future.",
+    "relevant_pages": [
+      54
+    ]
+  },
+  {
+    "question": "What is the diameter at breast height (DBH) measurement height above ground, and how is it measured for trees on sloping ground?",
+    "answer": "DBH is a tree's diameter measured at 137 cm height above ground. For trees on sloping ground, it is measured on the up-slope side of the tree.",
+    "relevant_pages": [
+      58
+    ]
+  }
+]

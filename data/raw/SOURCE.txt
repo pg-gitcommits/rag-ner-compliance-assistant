@@ -1,0 +1,9 @@
+This project's example corpus is "The Global Tree C-Sink Guidelines" (doc.
+4000001EN), published by Carbon Standards International AG.
+
+Download it yourself from the publisher's own site (not redistributed here
+-- their terms prohibit reproduction without permission):
+
+https://www.carbon-standards.com/docs/transfer/4000001EN.pdf
+
+Save it as data/raw/4000001EN.pdf, then follow the README's Usage section.
